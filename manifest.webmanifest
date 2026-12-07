@@ -1,10 +1,10 @@
 {
   "name": "DailyPocket",
   "short_name": "DailyPocket",
-  "description": "Useful tools for everyday life.",
+  "description": "Everyday money, savings and learning tools.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f5f7fb",
+  "background_color": "#f4f7fb",
   "theme_color": "#10213a",
   "icons": [
     {
