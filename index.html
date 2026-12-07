@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10213a">
+  <meta name="description" content="DailyPocket — simple tools for everyday money, learning and life.">
+  <title>DailyPocket</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DailyPocket home"><span class="brand-icon">▣</span> DailyPocket</a>
+    <button id="installBtn" class="install-btn" hidden>Install app</button>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR EVERYDAY COMPANION</p>
+        <h1>Make every day<br><span>count.</span></h1>
+        <p class="hero-copy">Simple tools to manage your money, learn something new and stay organised.</p>
+        <a class="primary-link" href="#tools">Explore your tools <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="coin">D</div><div class="spark s1">✦</div><div class="spark s2">✧</div></div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading"><div><p class="eyebrow">MADE FOR EVERYDAY LIFE</p><h2>Your pocket tools</h2></div><span class="small-pill">Free to use</span></div>
+      <div class="tool-grid">
+        <button class="tool-card" data-panel="calculator"><span class="tool-icon purple">＋</span><b>Quick calculator</b><small>Calculate in seconds</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-panel="budget"><span class="tool-icon green">▤</span><b>Budget tracker</b><small>Keep an eye on spending</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-panel="learn"><span class="tool-icon orange">✦</span><b>Daily learning</b><small>A useful idea every day</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-panel="notes"><span class="tool-icon blue">☷</span><b>Quick notes</b><small>Save thoughts on this device</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="panel" id="activePanel" aria-live="polite">
+      <div class="panel-empty"><span class="empty-icon">✦</span><h3>What would you like to do?</h3><p>Choose a tool above to get started.</p></div>
+    </section>
+
+    <section class="ad-slot" aria-label="Advertisement area">
+      <span class="ad-label">ADVERTISEMENT</span>
+      <p>Ad space reserved for approved advertising.</p>
+      <small>Ads will appear here only after the site is approved and the publisher code is configured.</small>
+    </section>
+
+    <section class="tip">
+      <div class="tip-icon">☀</div><div><p class="eyebrow">A LITTLE REMINDER</p><h3>Small steps add up.</h3><p>Track one expense today. A little awareness can make a big difference.</p></div>
+    </section>
+  </main>
+
+  <footer><span class="brand"><span class="brand-icon">▣</span> DailyPocket</span><p>Useful tools for everyday life, wherever you are.</p><small>© <span id="year"></span> DailyPocket · <a href="privacy.html">Privacy</a></small></footer>
+  <script src="app.js"></script>
+</body>
+</html>

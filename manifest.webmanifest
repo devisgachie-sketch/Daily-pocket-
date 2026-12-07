@@ -1,0 +1,17 @@
+{
+  "name": "DailyPocket",
+  "short_name": "DailyPocket",
+  "description": "Useful tools for everyday life.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#10213a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
